@@ -1,0 +1,20 @@
+{
+    "name": "mercator/wn-dynblocks-plugin",
+    "type": "winter-plugin",
+    "description": "Dynamic components in Static Pages blocks (.block)",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Helmut Kaufmann",
+            "email": "software@mercator.li",
+            "role": "Original Author"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "composer/installers": "~1.11 || ~2.0"
+    },
+    "extra": {
+        "installer-name": "dynblocks"
+    }
+}
